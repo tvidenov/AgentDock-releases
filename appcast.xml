@@ -3,6 +3,17 @@
     <channel>
         <title>AgentDock</title>
         <item>
+            <title>1.5.5</title>
+            <pubDate>Sun, 15 Nov 2026 14:47:11 +0200</pubDate>
+            <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
+            <sparkle:version>222</sparkle:version>
+            <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li><strong>Claude team agents stay visible during long commands.</strong> Working teammates no longer disappear after 90 seconds without a transcript update. Idle teammates stay hidden, and removing or replacing a teammate stops tracking the old instance.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.5.5/AgentDock-1.5.5.dmg" length="9597873" type="application/octet-stream" sparkle:edSignature="42eyDsd5MSS5yDoI1MMVvO0zNZ86DaXVM/AZzO8My7HuPAuxBs/8vvewdT/h5Cj8tXAmBkcGnfQRotPsoVkOBA=="/>
+        </item>
+        <item>
             <title>1.5.4</title>
             <pubDate>Fri, 13 Nov 2026 16:36:46 +0200</pubDate>
             <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
@@ -25,18 +36,6 @@
 <ul><li><strong>Claude Code agent teams in cmux</strong>: a team lead no longer flashes "needs you" each time it ends a turn while its teammates are still working. cmux reports such a lead as "Waiting" (on its background work), which AgentDock read as waiting on you, so a card and the question pop-up appeared for a few seconds and went again.</li></ul>
 ]]></description>
             <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.5.3/AgentDock-1.5.3.dmg" length="9572334" type="application/octet-stream" sparkle:edSignature="dfmTh2T7eeSQxiO0s1tDvlArdPy+sciN7XiCBDyVow3UjiI5ndqwPGNYfpLQ3AAE7+cQJJHNf2U3h09Vp+gfBA=="/>
-        </item>
-        <item>
-            <title>1.5.2</title>
-            <pubDate>Fri, 13 Nov 2026 15:06:03 +0200</pubDate>
-            <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
-            <sparkle:version>216</sparkle:version>
-            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>AgentDock 1.5.2: two fixes.</strong></p>
-<ul><li><strong>Claude Code agent teams</strong>: a team lead waiting at an empty prompt no longer shows "Waiting for you in a form AgentDock can't read yet", and ⌥⌥ messages and Inbox replies to it are no longer refused as unsent text. The list of teammates under Claude's status line hid its empty prompt from AgentDock.</li><li><strong>Menu bar menu</strong>: an agent with a very long title no longer stretches the menu across the screen. Titles are cut at a word, in the Dock menu too.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.5.2/AgentDock-1.5.2.dmg" length="9572248" type="application/octet-stream" sparkle:edSignature="IgIojMZ7PFTM6qhrrARRIHUP4wC2FNHLh8XdCOioX3Tc4WsX+ffntS9a0BVh9ybs8nnyktB5TZrx0XNe5nFaCA=="/>
         </item>
         <item>
             <title>1.0.1</title>
