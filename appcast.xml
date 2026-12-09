@@ -3,6 +3,18 @@
     <channel>
         <title>AgentDock</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Wed, 09 Dec 2026 23:24:19 +0200</pubDate>
+            <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
+            <sparkle:version>228</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>AgentDock 1.6.0: OpenCode 2, Rex and Orca terminals, and machine load monitoring.</strong></p>
+<ul><li><strong>OpenCode 2 support</strong>: OpenCode now shows out of the box (no preview toggle needed) with its own logo, live working/idle/question status, running subagents as a tree under the session, file edits for the collision radar, and full History, Activity and Token tracking across both OpenCode 1 and OpenCode 2 stores.</li><li><strong>Rex and Orca terminals</strong>: Full support for agents running in Rex (<code>REX_BLOCK</code>) and Orca (<code>ORCA_TERMINAL_HANDLE</code>), including screen reads, typing answers and ⌥⌥ messages, jumping straight to the right block or tab, and launching second-opinion reviews beside the agent.</li><li><strong>Machine load &amp; overload alerts</strong>: A quiet heat bar on the folded strip and a compact load pill beside <strong>Now</strong> appear automatically when your Mac gets busy (Settings › Appearance › Machine load: Off, When busy, Always), plus an optional overload notification (Settings › Inbox › The machine is overloaded) that calls out Spotlight (<code>mds</code>), Time Machine (<code>backupd</code>), or cloud sync spikes with one-click shortcuts and macOS tips.</li><li><strong>Claude Code reliability</strong>: Keeps Claude teammate reports quiet while background work continues and discards stale Claude startup records after a newer session ends.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.6.0/AgentDock-1.6.0.dmg" length="10923456" type="application/octet-stream" sparkle:edSignature="clhRtn+RLNex+5CvVahE4bLnwZ6SbgiEep4M2IH1u3fQQSeDVqc8cufmcw8DRUom//cHH32T64aAXC1tl4rnBA=="/>
+        </item>
+        <item>
             <title>1.5.5</title>
             <pubDate>Sun, 15 Nov 2026 14:47:11 +0200</pubDate>
             <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
@@ -24,18 +36,6 @@
 <ul><li><strong>Claude's questions with a preview</strong>: when Claude Code asks a question and shows a preview beside the options, the Inbox and the question pop-up now show the question and its options, and picking one answers it. Before, the card said "Waiting for you in a form AgentDock can't read yet". The preview itself stays in the terminal.</li></ul>
 ]]></description>
             <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.5.4/AgentDock-1.5.4.dmg" length="9581939" type="application/octet-stream" sparkle:edSignature="7nfgLWv2RFmLjoBZ+aYGac41ykYZRtINjMdqXZQ+FK1wCunNB2LmfxYmTvLLz3YPoMlsHvqfk67MvEUCldjPDw=="/>
-        </item>
-        <item>
-            <title>1.5.3</title>
-            <pubDate>Fri, 13 Nov 2026 15:54:42 +0200</pubDate>
-            <link>https://github.com/tvidenov/AgentDock-releases/releases</link>
-            <sparkle:version>218</sparkle:version>
-            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>AgentDock 1.5.3: one fix.</strong></p>
-<ul><li><strong>Claude Code agent teams in cmux</strong>: a team lead no longer flashes "needs you" each time it ends a turn while its teammates are still working. cmux reports such a lead as "Waiting" (on its background work), which AgentDock read as waiting on you, so a card and the question pop-up appeared for a few seconds and went again.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/tvidenov/AgentDock-releases/releases/download/v1.5.3/AgentDock-1.5.3.dmg" length="9572334" type="application/octet-stream" sparkle:edSignature="dfmTh2T7eeSQxiO0s1tDvlArdPy+sciN7XiCBDyVow3UjiI5ndqwPGNYfpLQ3AAE7+cQJJHNf2U3h09Vp+gfBA=="/>
         </item>
         <item>
             <title>1.0.1</title>
